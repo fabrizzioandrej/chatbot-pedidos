@@ -1,0 +1,28 @@
+2025/09/15-13:19:09.049 868 Reusing MANIFEST C:\Users\fjara\Documents\Projects\bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/15-13:19:09.056 868 Recovering log #1132
+2025/09/15-13:19:09.086 868 Reusing old log C:\Users\fjara\Documents\Projects\bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/001132.log 
+2025/09/15-13:19:13.921 2cf4 Level-0 table #1142: started
+2025/09/15-13:19:13.936 2cf4 Level-0 table #1142: 448669 bytes OK
+2025/09/15-13:19:13.938 2cf4 Delete type=0 #1132
+2025/09/15-13:19:13.939 2cf4 Manual compaction at level-0 from '\x00N\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00O\x00\x00\x00' @ 0 : 0; will stop at '\x00N\x00\x00\x05' @ 5511001 : 1
+2025/09/15-13:19:13.939 2cf4 Compacting 1@0 + 0@1 files
+2025/09/15-13:19:13.956 2cf4 Generated table #1143@0: 6484 keys, 204801 bytes
+2025/09/15-13:19:13.956 2cf4 Compacted 1@0 + 0@1 files => 204801 bytes
+2025/09/15-13:19:13.957 2cf4 compacted to: files[ 0 1 10 0 0 0 0 ]
+2025/09/15-13:19:13.957 2cf4 Delete type=2 #1142
+2025/09/15-13:19:13.958 2cf4 Manual compaction at level-0 from '\x00N\x00\x00\x05' @ 5511001 : 1 .. '\x00O\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/15-13:19:15.332 2cf4 Compacting 1@1 + 5@2 files
+2025/09/15-13:19:15.413 2cf4 Generated table #1144@1: 87347 keys, 2239498 bytes
+2025/09/15-13:19:15.507 2cf4 Generated table #1145@1: 80733 keys, 2271907 bytes
+2025/09/15-13:19:15.547 2cf4 Generated table #1146@1: 3847 keys, 2154819 bytes
+2025/09/15-13:19:15.584 2cf4 Generated table #1147@1: 8792 keys, 2146554 bytes
+2025/09/15-13:19:15.649 2cf4 Generated table #1148@1: 19362 keys, 2164531 bytes
+2025/09/15-13:19:15.659 2cf4 Generated table #1149@1: 66 keys, 29472 bytes
+2025/09/15-13:19:15.659 2cf4 Compacted 1@1 + 5@2 files => 11006781 bytes
+2025/09/15-13:19:15.660 2cf4 compacted to: files[ 0 0 11 0 0 0 0 ]
+2025/09/15-13:19:15.661 2cf4 Delete type=2 #1135
+2025/09/15-13:19:15.661 2cf4 Delete type=2 #1136
+2025/09/15-13:19:15.661 2cf4 Delete type=2 #1137
+2025/09/15-13:19:15.661 2cf4 Delete type=2 #1138
+2025/09/15-13:19:15.661 2cf4 Delete type=2 #1139
+2025/09/15-13:19:15.661 2cf4 Delete type=2 #1143

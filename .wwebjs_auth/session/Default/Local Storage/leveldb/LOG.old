@@ -1,0 +1,6 @@
+2025/09/15-09:23:34.555 7460 Reusing MANIFEST C:\Users\fjara\Documents\Projects\bot\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2025/09/15-09:23:34.564 7460 Recovering log #17
+2025/09/15-09:23:34.568 7460 Reusing old log C:\Users\fjara\Documents\Projects\bot\.wwebjs_auth\session\Default\Local Storage\leveldb/000017.log 
+2025/09/15-09:25:38.430 35ec Level-0 table #21: started
+2025/09/15-09:25:38.444 35ec Level-0 table #21: 15254 bytes OK
+2025/09/15-09:25:38.446 35ec Delete type=0 #17
